@@ -1,14 +1,13 @@
 # Disease Prediction System
 
-Live demo: [disease-prediction-f4qa.onrender.com](https://disease-prediction-f4qa.onrender.com).
-It runs on Render's free plan, so the first request after a quiet spell takes
-about a minute to wake the server.
+Six machine learning models share one FastAPI service. Explore how a score changes when a measurement is missing.
+This is an educational demo. Use the built-in examples and keep personal health data out of the app.
 
-This project serves six machine learning models through one FastAPI service. You can
-send a list of symptoms and get a ranked list from 41 conditions. You can also
-submit clinical measurements for heart disease, diabetes and liver disease risk
-estimates. The responses include model scores, the inputs that affected the
-result, and any missing measurements the model filled in.
+1. Open the [heart model](https://disease-prediction-f4qa.onrender.com/#/checks/heart) and choose **Use example**. The server can take a minute to start.
+2. Run the check. Compare the score with the model's cutoff and look for inputs the model filled in.
+3. Open [the model results](https://disease-prediction-f4qa.onrender.com/#/models/heart) to see how it performed on held-out data.
+
+The other checks include symptom ranking across 41 conditions and models for diabetes and liver disease.
 
 The dengue model estimates severity among patients who already have confirmed
 dengue. It trains on a sample of Brazil's 2023 case records. The malaria model
